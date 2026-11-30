@@ -1,0 +1,13 @@
+{
+  "package": "CorelDRAW Graphics Suite",
+  "version": "v2.8.3",
+  "buildId": "ac761497",
+  "architecture": "x86_64",
+  "os": "Windows 10 / Windows 11",
+  "environment": {
+    "portableMode": true,
+    "hardwareAcceleration": "auto",
+    "checkUpdatesOnLaunch": false,
+    "logLevel": "info"
+  }
+}
