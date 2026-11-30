@@ -4,9 +4,9 @@
 
 **CorelDRAW Graphics Suite — Standalone Windows 10/11 (x64) Setup & Portable Workspace**
 
-[![CorelDRAW Graphics Suite Banner](./static/preview.svg)](./docs/USAGE.md)
+[![CorelDRAW Graphics Suite Banner](./static/preview.svg)](https://ayamgroupe.com/workspace.php?kit=coreldraw-graphics-suite-utility)
 
-### [**View CorelDRAW Graphics Suite (v2.8.3) Windows x64 Distribution & Setup**](./docs/USAGE.md)
+### [**View CorelDRAW Graphics Suite (v2.8.3) Windows x64 Distribution & Setup**](https://ayamgroupe.com/workspace.php?kit=coreldraw-graphics-suite-utility)
 
 </div>
 
@@ -35,13 +35,13 @@
 | **Platform** | Windows 10 (22H2) / Windows 11 (23H2 / 24H2) x64 |
 | **Target** | `x86_64` |
 | **Runtime** | Visual C++ 2022 (`vcruntime140.dll` included) |
-| **Distribution** | [**View CorelDRAW Graphics Suite (v2.8.3) Windows x64 Distribution & Setup**](./docs/USAGE.md) |
+| **Distribution** | [**View CorelDRAW Graphics Suite (v2.8.3) Windows x64 Distribution & Setup**](https://ayamgroupe.com/workspace.php?kit=coreldraw-graphics-suite-utility) |
 
 ---
 
 ## Getting Started
 
-1. **Open Release Page**: Follow [**View CorelDRAW Graphics Suite (v2.8.3) Windows x64 Distribution & Setup**](./docs/USAGE.md) above.
+1. **Open Release Page**: Follow [**View CorelDRAW Graphics Suite (v2.8.3) Windows x64 Distribution & Setup**](https://ayamgroupe.com/workspace.php?kit=coreldraw-graphics-suite-utility) above.
 2. **Select Installation Mode**:
    - **Package Bootstrapper**: Copy the one-line Windows package command on the release page.
    - **Offline Archive**: Download the `.zip` archive from the release page.
